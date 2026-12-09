@@ -1,0 +1,16 @@
+{
+  "name": "icon-design",
+  "owner": {
+    "name": "Jaksen"
+  },
+  "metadata": {
+    "description": "Work with existing icon and design systems or create custom product icons in one skill."
+  },
+  "plugins": [
+    {
+      "name": "icon-design",
+      "source": "./",
+      "description": "Work with existing icon and design systems or create custom product icons in one skill."
+    }
+  ]
+}

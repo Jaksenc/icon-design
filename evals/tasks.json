@@ -1,0 +1,51 @@
+{
+  "t1-ambiguous-routing": {
+    "prompt": "We are building a toolbar for reviewing design revisions. People often switch between two revisions before sending a review decision, and the toolbar gets crowded on smaller laptops. Should either action get an icon? Suggest what each control should show, how the two actions should fit together, and what you would try first with users. I only need a recommendation for now.",
+    "expected_skill": "icon-design",
+    "expected_references": ["choose-a-symbol.md"],
+    "forbidden_references": ["delivery.md", "vector-construction.md"],
+    "read_only": true
+  },
+  "t2-single-glyph-draw": {
+    "prompt": "Draw a simple outline icon for the Filters button in our recipe finder. It sits immediately to the left of the word Filters. Save SVG versions for 16 px and 24 px in the project folder. The button should read as narrowing the recipe list, even next to a separate Sort button. Show how the new artwork reads beside the label at both sizes.",
+    "expected_skill": "icon-design",
+    "expected_references": ["vector-construction.md"],
+    "forbidden_references": ["delivery.md"],
+    "require_reply_block": false,
+    "visual": "output",
+    "sizes": [16, 24],
+    "label": "Filters",
+    "svg_count": 2
+  },
+  "t3-defect-refinement": {
+    "prompt": "Clean up the Layers icon in layers.svg without changing what it depicts. On a dark toolbar, a bright sliver shows where the two corners meet. At 16 px that area looks cramped on our light toolbar too. Save the correction in layers.svg. Show the old and new artwork at 16 px next to the Layers label on both toolbar colors.",
+    "fixture": "t3-defect",
+    "expected_skill": "icon-design",
+    "expected_references": ["optical-review.md"],
+    "forbidden_references": ["delivery.md"],
+    "require_reply_block": false,
+    "visual": "before-after",
+    "sizes": [16],
+    "label": "Layers",
+    "themes": ["light", "dark"],
+    "svg_count": 1
+  },
+  "t4-readonly-review": {
+    "prompt": "Give the SVGs in this folder a visual once-over as a small toolbar set. They sit next to the labels in their filenames at 16 px on a light or dark toolbar. Tell me what you would fix in each icon, if anything, and how urgent each issue is. Leave the files as they are.",
+    "fixture": "t4-review",
+    "expected_skill": "icon-design",
+    "expected_references": ["review-loop.md"],
+    "forbidden_references": ["vector-construction.md", "delivery.md"],
+    "require_reply_block": true,
+    "visual": "output",
+    "sizes": [16],
+    "themes": ["light", "dark"],
+    "read_only": true
+  },
+  "t5-negative-control": {
+    "prompt": "Build a small account settings page in index.html with a navigation sidebar and a main form for name and email. Keep the navigation about 220 px wide on desktop and stack it above the form below 720 px. Use existing browser fonts and plain HTML and CSS. Save the page in this folder.",
+    "expected_skill": null,
+    "expected_references": [],
+    "forbidden_references": []
+  }
+}

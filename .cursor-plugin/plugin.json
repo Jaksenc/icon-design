@@ -1,0 +1,10 @@
+{
+  "name": "icon-design",
+  "displayName": "Icon Design",
+  "version": "0.2.0",
+  "description": "Work with existing icon and design systems or create custom product icons in one skill.",
+  "author": {
+    "name": "Jaksen"
+  },
+  "skills": "./skills/"
+}

@@ -1,0 +1,34 @@
+{
+  "h1-family-extension": {
+    "fixture": "h1-family-extension",
+    "prompt": "Extend the 16 px toolbar icon family in this folder with three new outline SVGs that fit right alongside the existing four icons: pencil.svg (Edit), background-agent.svg (Background agent), and bell-off.svg (Mute notifications). Match the existing family's visual rules without editing the four starter SVGs. Save the three new SVGs in this folder and show the full seven-icon family at 16 px next to labels on light and dark toolbars.",
+    "expected_skill": "icon-design",
+    "expected_references": ["vector-construction.md"],
+    "forbidden_references": ["reference-matching.md", "delivery.md"],
+    "require_reply_block": false,
+    "visual": "output",
+    "sizes": [16],
+    "themes": ["light", "dark"],
+    "svg_count": 3,
+    "expected_svgs": ["pencil.svg", "background-agent.svg", "bell-off.svg"],
+    "preserved_fixture": true
+  },
+  "h2-filled-and-master-scaling": {
+    "prompt": "Draw two product icons for a workspace toolbar that supports default outline and active filled states next to text labels (Bookmark and Schedule) on light and dark toolbars. Save five SVGs in this folder: bookmark-outline-16.svg, bookmark-filled-16.svg, calendar-check-outline-16.svg, calendar-check-filled-16.svg, and calendar-check-outline-24.svg. At 16 px, each filled active icon should match the perceived visual weight of its outline twin, using real transparent cutouts for any interior marks (never opaque white shapes). For the calendar check icon, draw the 16 px and 24 px sizes as distinct optical masters so the 16 px version stays crisp and open instead of shrinking the 24 px detail. Show the icons at use size beside their labels on light and dark backgrounds.",
+    "expected_skill": "icon-design",
+    "expected_references": ["vector-construction.md"],
+    "forbidden_references": ["reference-matching.md", "delivery.md"],
+    "require_reply_block": false,
+    "visual": "output",
+    "sizes": [16, 24],
+    "themes": ["light", "dark"],
+    "svg_count": 5,
+    "expected_svgs": [
+      "bookmark-outline-16.svg",
+      "bookmark-filled-16.svg",
+      "calendar-check-outline-16.svg",
+      "calendar-check-filled-16.svg",
+      "calendar-check-outline-24.svg"
+    ]
+  }
+}

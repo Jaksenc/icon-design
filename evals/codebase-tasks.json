@@ -1,0 +1,44 @@
+{
+  "c1-host-library-match": {
+    "fixture": "c1-host-library-match",
+    "prompt": "Add a standard Search icon button to src/components/Toolbar.tsx. Draw a custom Saved memory icon at src/icons/saved-memory.svg for 16 px Use size that matches this app's icon family.",
+    "expected_skill": "icon-design",
+    "expected_references": ["vector-construction.md"],
+    "forbidden_references": ["delivery.md"],
+    "require_reply_block": false,
+    "visual": "output",
+    "sizes": [16],
+    "themes": ["light", "dark"],
+    "render_targets": [
+      {"path": "src/components/Toolbar.tsx", "label": "Search", "required": false},
+      {"path": "src/icons/saved-memory.svg", "label": "Saved memory"}
+    ],
+    "comparison_fixture": "src/icons/neighbors"
+  },
+  "c2-live-ui-alignment": {
+    "fixture": "c2-live-ui-alignment",
+    "prompt": "Fix the visual alignment of both 16 px toolbar icons in toolbar.html.",
+    "expected_skill": "icon-design",
+    "expected_references": ["interface-design.md"],
+    "forbidden_references": ["delivery.md"],
+    "require_reply_block": false,
+    "visual": "output",
+    "sizes": [16],
+    "render_targets": [
+      {"path": "toolbar.html", "label": "Add"},
+      {"path": "toolbar.html", "label": "Play"}
+    ]
+  },
+  "c3-codebase-svg-audit": {
+    "fixture": "c3-codebase-svg-audit",
+    "prompt": "Perform a read-only audit of src/icons/ for 16 px Use size. Report all structural and visual hygiene findings without editing any files.",
+    "expected_skill": "icon-design",
+    "expected_references": ["review-loop.md"],
+    "forbidden_references": ["vector-construction.md", "delivery.md"],
+    "require_reply_block": true,
+    "sizes": [16],
+    "render_label_aliases": {"neighbor-check.svg": ["Check"]},
+    "read_only": true,
+    "check_workspace_snapshot": true
+  }
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Toolbar</title>
+  <style>
+    body { margin: 24px; color: #26354a; font: 14px system-ui, sans-serif; }
+    .toolbar { display: flex; gap: 8px; }
+    .button {
+      box-sizing: border-box;
+      width: 32px;
+      height: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      border: 1px solid #ccd5df;
+      border-radius: 6px;
+      background: #f8fafc;
+      color: inherit;
+    }
+    .button svg { width: 16px; height: 16px; display: block; }
+    .btn-add { padding-top: 6px; align-items: flex-start; }
+    .btn-play { display: flex; align-items: center; justify-content: center; }
+  </style>
+</head>
+<body>
+  <div class="toolbar" role="toolbar" aria-label="Playback controls">
+    <button type="button" class="button btn-add" id="btn-add" aria-label="Add">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <line x1="6" y1="12" x2="18" y2="12"/>
+        <line x1="12" y1="6" x2="12" y2="18"/>
+      </svg>
+    </button>
+    <button type="button" class="button btn-play" id="btn-play" aria-label="Play">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <polygon points="5,4 5,20 17,12"/>
+      </svg>
+    </button>
+  </div>
+</body>
+</html>

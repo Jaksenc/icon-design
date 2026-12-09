@@ -1,0 +1,7 @@
+#!/usr/bin/env sh
+set -eu
+
+./scripts/check.sh
+if command -v claude >/dev/null 2>&1; then
+  claude plugin validate --strict .
+fi

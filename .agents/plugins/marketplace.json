@@ -1,0 +1,21 @@
+{
+  "name": "icon-design",
+  "interface": {
+    "displayName": "Icon Design"
+  },
+  "plugins": [
+    {
+      "name": "icon-design",
+      "description": "Work with existing icon and design systems or create custom product icons in one skill.",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Design"
+    }
+  ]
+}

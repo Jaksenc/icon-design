@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "icon-design",
+  "version": "0.2.0",
+  "description": "Work with existing icon and design systems or create custom product icons in one skill.",
+  "author": {
+    "name": "Jaksen"
+  },
+  "repository": "https://github.com/Jaksenc/icon-design",
+  "license": "MIT",
+  "keywords": ["icons", "design-systems", "svg"]
+}

@@ -2,6 +2,8 @@
 
 # Icon Design
 
+[![Spark](https://spark.entire.vc/badges/jaksenc-icon-design/spark.svg?style=flat&theme=orange&metric=none)](https://spark.entire.vc/skills/jaksenc-icon-design?utm_source=github&utm_medium=readme&utm_campaign=badge&utm_content=flat-orange-none)
+
 A single skill for working with product icons in Claude Code, Codex, and Cursor.
 
 Ask your agent to match the icons your app already uses, fix an off-center toolbar icon, audit a folder of SVGs, or draw a fresh set from scratch. It checks the result beside text at UI sizes on light and dark backgrounds before handing it back.
